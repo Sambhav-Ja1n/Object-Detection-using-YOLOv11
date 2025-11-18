@@ -1,0 +1,9 @@
+# Minimal dependencies for training/evaluating YOLO with Ultralytics
+ultralytics>=8.2.0,<9
+# Optional runtime helpers
+opencv-python>=4.8.0
+matplotlib>=3.7.0
+numpy>=1.24.0
+
+# For Tkinter-based UI image display
+Pillow>=10.0.0
