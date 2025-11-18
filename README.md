@@ -1,3 +1,4 @@
+<img width="789" height="1033" alt="image" src="https://github.com/user-attachments/assets/98c3bc15-9428-4448-90f6-ea0246a01707" />
 <div align="center">
 
 # Object Detection: Animal / Car / Person (YOLOv11)
